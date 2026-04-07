@@ -2,6 +2,9 @@
 
 A minimal project showing how to split MVC across a network boundary. One button, one model (a list of verbs), one client, one server. The domain is trivial on purpose — the interesting part is the control flow.
 
+<img width="794" height="485" alt="image" src="https://github.com/user-attachments/assets/7e290dc1-9e06-4c1b-ac74-594fe7f330bd" />
+
+
 ## Intro
 
 In local MVC, the controller calls the model and updates the view directly. Everything runs in the same process, same thread (or at least same event loop).
